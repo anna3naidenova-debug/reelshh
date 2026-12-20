@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "mode": "linked",
+  "videos": [{"path": "your-video.mp4", "fit": "cover", "rights": {"source": "Съёмка школы HĚN HĂO", "permission": "Собственный материал; согласия участников получены"}}],
+  "remove_pauses": true,
+  "asr": {"model": "tiny", "language": "ru"},
+  "titles": [{"start": 0, "end": 3, "text": "Как сказать привет?"}],
+  "cards": [{"start": 3, "end": 6, "hanzi": "你好", "pinyin": "nǐ hǎo", "translation": "Привет"}]
+}
